@@ -1,0 +1,74 @@
+1º período:
+
+Matemática
+Álgebra
+Circuitos I
+Introdução a Engenharia
+Quimica
+
+2º período:
+
+Cálculo I
+Física I
+Circuitos II
+Analógica I
+Desenho Técnico
+
+3º período
+
+Cálculo II
+Física II
+Analógica II
+Algoritmos I
+Estatística
+
+4º período
+
+Cálculo III
+Física III
+Algoritmos II
+Banco de Dados I
+Digital I
+
+5º período
+
+Cálculo Numérico
+Probabilidade
+Sinais e Sistemas
+Banco de Dados II
+Digital II
+
+6º período
+
+Algoritmos III
+Computação Gráfica
+Programação Orientada a Objetos
+Compiladores
+Sistemas Operacionais
+
+7º período
+
+Microcontroladores
+Administração
+Arquitetura de Computadores
+Análise de Dados
+Inteligência Computacional
+
+8º período
+
+Economia
+Engenharia de Software
+Redes
+Estágio Supervisionado
+
+9º período
+
+Banco de Dados III
+Análise de Dados II
+Computação Gráfica II
+
+10º período
+
+TCC
+
+
